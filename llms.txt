@@ -1,0 +1,16 @@
+# dart-mcp-client
+
+> Minimal MCP client in Dart for Flutter apps: tool discovery, calls, HTTP and stdio transports and error handling Dart package `trysac_dart_mcp_client`, MIT licensed, Dart >= 3.14, Dart SDK
+> libraries only.
+
+## Docs
+
+- [README](README.md): problem, install, usage example
+- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
+- [Architecture](docs/ARCHITECTURE.md): shape of the library and its public API
+- [Testing](docs/TESTING.md): how to run and extend the tests
+
+## Optional
+
+- [Stack](docs/STACK.md): tools used and discarded
+- [Changelog](CHANGELOG.md): release history
