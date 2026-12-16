@@ -9,7 +9,7 @@
 | dart format | The SDK formatter (format gate), 120 columns. |
 | dart analyze + lints | The analyzer with strict casts, inference and raw types, the recommended lints and public API docs (lint gate). |
 | package:test + package:coverage | Tests and line coverage of `lib/` (read by the gate). |
-| kiri_check | Property tests with generators, a fixed seed and shrinking, integrated with package:test. |
+| kiri_check | Property tests with generators, a fixed seed and shrinking, integrated with package:test. Not yet used by the current tests. |
 | dart doc | The docs gate builds the API documentation (`--dry-run`). |
 | Semgrep CE + OSV-Scanner | The factory's own rules; OSV advisories over `pubspec.lock`. |
 | pub.dev advisories | The security advisories `dart pub get` reports, for every locked package. |
