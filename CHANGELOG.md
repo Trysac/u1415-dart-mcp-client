@@ -9,4 +9,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Added an MCP client with HTTP and stdio transports, the initialize handshake, tools/list, tools/call and typed errors (McpError with stable codes).
 - Initial project structure from the factory utility template.
